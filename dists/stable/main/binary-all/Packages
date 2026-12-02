@@ -1,0 +1,17 @@
+Package: czaru-system
+Architecture: all
+Version: 1.1
+Priority: optional
+Section: admin
+Maintainer: CZARU <czarugpt@vp.pl>
+Depends: python3-gi, gir1.2-gtk-3.0, gir1.2-vte-2.91, libnotify-bin, policykit-1, curl
+Filename: pool/main/czaru-system_1.1_all.deb
+Size: 6858
+MD5sum: 76202450d8579f6d9e33962859846fd4
+SHA1: d87c009e79f5b7f70b9191eae9618f23e1e7e43c
+SHA256: f9644d7557bd04dca72bcb57bf106bb51808448235d8dd6e939e3c6a49620f20
+SHA512: 4412f98fa98e8c443f445387b042c1317bdaecd3c9994dcdf0102eb1189c3e56987d7c9a50fd584f9a92581985d6f8d1e4658e57d119429e73067c073612af25
+Description: CZARU OS - Centrum CZARU, aktualizacje i tożsamość systemu
+ Centrum CZARU, powiadomienia o aktualizacjach, kanał aktualizacji CZARU
+ oraz nazwa systemu CZARU OS chroniona przed nadpisaniem.
+

@@ -1,0 +1,41 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 all
+Codename: stable
+Components: main
+Date: Tue, 01 Dec 2026 20:08:19 +0000
+Label: CZARU OS
+Origin: CZARU
+Suite: stable
+MD5Sum:
+ 2d93ff28b0fc7f229191a80bff089f8b              141 Release
+ f5ade01f15cf686d736962ed7eb1be3c              771 main/binary-all/Packages
+ cbe1194f6ee5e27d24dfdb75ab41df7f              556 main/binary-all/Packages.gz
+ f5ade01f15cf686d736962ed7eb1be3c              771 main/binary-amd64/Packages
+ cbe1194f6ee5e27d24dfdb75ab41df7f              556 main/binary-amd64/Packages.gz
+SHA1:
+ 2b69a8662bd162433351d0bb5855096f53e4e849              141 Release
+ 5406cfc0c40daa59d61fb6d51591b11154995c0e              771 main/binary-all/Packages
+ a968cd0b74147709d211ec287771355e7f7e3b5b              556 main/binary-all/Packages.gz
+ 5406cfc0c40daa59d61fb6d51591b11154995c0e              771 main/binary-amd64/Packages
+ a968cd0b74147709d211ec287771355e7f7e3b5b              556 main/binary-amd64/Packages.gz
+SHA256:
+ 586886a4792bbdd6651ce9a17f69fe83bf6a519aca83144fd2a4dd1b243c8f5c              141 Release
+ 7ef628fc05ca70c2983de853573ce323cfb2a677cbe4e50736afea5e56570db3              771 main/binary-all/Packages
+ ed6616f09c2c2b5e2bd228b9f0a6995fb030db82115002f6115b52e78a38b450              556 main/binary-all/Packages.gz
+ 7ef628fc05ca70c2983de853573ce323cfb2a677cbe4e50736afea5e56570db3              771 main/binary-amd64/Packages
+ ed6616f09c2c2b5e2bd228b9f0a6995fb030db82115002f6115b52e78a38b450              556 main/binary-amd64/Packages.gz
+SHA512:
+ 4b9c85a115aed7135a7bb7620e64eaaff5ab1a2aa915eb37fd6e31fc95fcb67a712e8cf7a72896890fa246bd8e2a61988b4eeb5e05e46631e5273f1a222dfa71              141 Release
+ 3442bc3e8ff10e8d89dec78b9f0396e3cc3ffd39b8ef383812c6d3be8ef739a77c07fcf0aac66de0241e7eb3edaade00a020f624099e3ca4c878cb66a5d5b81b              771 main/binary-all/Packages
+ bb72e2fcc0858f15ad7fe0eb35a1730d86cbf2e869244c408f933ced5acc0b3e1074f326474ddfd796bfee8b6ba801b485ee864fec86dfc52d73c3ed1ad4a26a              556 main/binary-all/Packages.gz
+ 3442bc3e8ff10e8d89dec78b9f0396e3cc3ffd39b8ef383812c6d3be8ef739a77c07fcf0aac66de0241e7eb3edaade00a020f624099e3ca4c878cb66a5d5b81b              771 main/binary-amd64/Packages
+ bb72e2fcc0858f15ad7fe0eb35a1730d86cbf2e869244c408f933ced5acc0b3e1074f326474ddfd796bfee8b6ba801b485ee864fec86dfc52d73c3ed1ad4a26a              556 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQTKGO9h5OXO+O1tPbyK7oWnyiMYgAUCaw8pMwAKCRCK7oWnyiMY
+gI48AP4yUiUdjtS9idVa2TveiMAMJkVsl+z1BJYCW1AeTLyClAD+PhVY+mRqu4K3
+mQbgRRnzB/BLUoTZCCfSV6fmY85aYw4=
+=Zp/C
+-----END PGP SIGNATURE-----
